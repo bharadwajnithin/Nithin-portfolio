@@ -216,21 +216,18 @@ export interface ProjectsData {
 
 // ===== Skills =====
 export interface SkillsData {
-   languages: string[];
-   frontend: string[];
-   backend: string[];
-   cloud_devops: string[];
-   ai_ml: string[];
-   tools_platforms: string[];
-   cs_fundamentals: string[];
-   soft_skills: string[];
-   areas_of_interest: string[];
+   development: string[];
+   databases: string[];
+   it_support: string[];
+   developer_tools: string[];
+   professional_skills: string[];
 }
 
 // ===== Services =====
 export interface Service {
    id: number;
    title: string;
+   description?: string;
    list: string[];
 }
 

@@ -2,7 +2,7 @@ import { useState, useEffect, useMemo, useCallback } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { useLenis } from "lenis/react";
 import { FileText } from "lucide-react";
-import { getName, getRoles } from "@data/dataLoader";
+import { getAbout, getName, getRoles, getTitle } from "@data/dataLoader";
 import { staggerContainer, staggerItem } from "@utils/animations";
 import { CYAN, GREEN, TEXT_SECONDARY } from "@/constants/theme";
 import CvViewerModal from "@components/ui/CvViewerModal/CvViewerModal";
@@ -15,7 +15,9 @@ const HeroContent = () => {
    const [cvOpen, setCvOpen] = useState(false);
 
    const name = useMemo(() => getName(), []);
+   const title = useMemo(() => getTitle(), []);
    const roles = useMemo(() => getRoles(), []);
+   const about = useMemo(() => getAbout(), []);
 
    useEffect(() => {
       const interval = setInterval(() => {
@@ -76,32 +78,27 @@ const HeroContent = () => {
                      flexShrink: 0,
                   }}
                />
-               <span>Software Developer</span>
+               <span>{title}</span>
             </span>
          </motion.div>
 
-         {/* Heading: display face, name in accent, second line dimmed for
-             hierarchy (both lines equally bright read flat) */}
+         {/* Heading: display face, name in accent */}
          <motion.h1
             className="display-heading text-5xl sm:text-6xl md:text-7xl leading-[1.12] text-text-primary"
             variants={staggerItem}
          >
             Hi, I&apos;m <span style={{ color: CYAN }}>{name}</span>.
-            <br />
-            <span style={{ color: "var(--color-text-secondary)" }}>
-               Building practical applications.
-            </span>
          </motion.h1>
 
          {/* Animated role cycling */}
          <motion.div
-            className="h-9 md:h-11 flex items-center justify-center"
+            className="h-8 md:h-10 flex items-center justify-center"
             variants={staggerItem}
          >
             <AnimatePresence mode="wait">
                <motion.p
                   key={roleIndex}
-                  className="text-base md:text-xl"
+                  className="text-base md:text-xl font-medium"
                   style={{ color: TEXT_SECONDARY }}
                   initial={{ opacity: 0, y: 24 }}
                   animate={{ opacity: 1, y: 0 }}
@@ -112,6 +109,17 @@ const HeroContent = () => {
                </motion.p>
             </AnimatePresence>
          </motion.div>
+
+         {/* Hero description */}
+         {about.description && (
+            <motion.p
+               className="text-sm sm:text-base max-w-2xl leading-relaxed"
+               style={{ color: TEXT_SECONDARY }}
+               variants={staggerItem}
+            >
+               {about.description}
+            </motion.p>
+         )}
 
          {/* CTA buttons */}
          <motion.div
