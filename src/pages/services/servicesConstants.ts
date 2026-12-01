@@ -6,11 +6,15 @@ import {
    Bot,
    Shield,
    Sparkles,
+   Wrench,
+   Server,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 export const iconMap: Record<string, LucideIcon> = {
    "Full-Stack Development": Code,
+   "IT Support & Troubleshooting": Wrench,
+   "Backend Development": Server,
    "Cloud & DevOps": Cloud,
    "AI/ML & MLOps": Brain,
    "AI Agents & Tooling": Bot,

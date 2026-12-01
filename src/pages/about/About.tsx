@@ -15,12 +15,22 @@ const About = () => {
    const { isMobile } = useBreakpoint();
 
    const highlights = useMemo(
-      () => [
-         aboutInfo.current_role,
-         aboutInfo.education,
-         aboutInfo.specialization,
-         aboutInfo.competitive_programming,
-      ],
+      () =>
+         [
+            aboutInfo.intro,
+            aboutInfo.support_role,
+            aboutInfo.development_focus,
+         ].filter(Boolean),
+      [aboutInfo],
+   );
+
+   const mindsetHighlights = useMemo(
+      () =>
+         [
+            aboutInfo.mindset_practical,
+            aboutInfo.mindset_workflow,
+            aboutInfo.mindset_quality,
+         ].filter(Boolean),
       [aboutInfo],
    );
 
@@ -81,7 +91,7 @@ const About = () => {
                            fontWeight: 500,
                         }}
                      >
-                        building full-stack web applications
+                        software development &amp; IT support
                      </span>
                   </div>
 
@@ -117,6 +127,40 @@ const About = () => {
                   </div>
                </motion.div>
             </motion.div>
+
+            {/* How IT Support Makes Me a Better Developer */}
+            {mindsetHighlights.length > 0 && (
+               <motion.div
+                  variants={staggerContainer}
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true, margin: "0px 0px -80px 0px" }}
+                  style={{ marginTop: isMobile ? 40 : 56 }}
+               >
+                  <h3 className="dashed-rule" style={{ marginBottom: 24 }}>
+                     {aboutInfo.mindset_title ||
+                        "How IT Support Makes Me a Better Developer"}
+                  </h3>
+                  <div
+                     style={{
+                        display: "grid",
+                        gridTemplateColumns: isMobile
+                           ? "1fr"
+                           : "repeat(3, minmax(0, 1fr))",
+                        gap: 16,
+                     }}
+                  >
+                     {mindsetHighlights.map((text, i) => (
+                        <HighlightCard
+                           key={text}
+                           text={text}
+                           index={i + 3}
+                           isMobile={isMobile}
+                        />
+                     ))}
+                  </div>
+               </motion.div>
+            )}
 
             {/* Quick facts band (hero already shows the numeric stats) */}
             <QuickFacts isMobile={isMobile} />

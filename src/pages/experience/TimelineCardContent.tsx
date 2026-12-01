@@ -1,5 +1,6 @@
 import type { ProfessionalExperience, PositionOfResponsibility } from "@/types";
 import CompanyHeader from "./CompanyHeader";
+import TimelineExpandedContent from "./TimelineExpandedContent";
 
 interface TimelineCardContentProps {
    item: ProfessionalExperience | PositionOfResponsibility;
@@ -19,6 +20,10 @@ const TimelineCardContent = ({
       ("projects" in item && (item.projects?.length ?? 0) > 0) ||
       ("internal_contributions" in item &&
          (item.internal_contributions?.length ?? 0) > 0);
+   const hasInlineBody =
+      !hasDetail &&
+      (Object.keys(item.description || {}).length > 0 ||
+         (item.skills?.length ?? 0) > 0);
 
    const content = (
       <>
@@ -28,6 +33,15 @@ const TimelineCardContent = ({
             isMobile={isMobile}
             marginLeft={ml}
          />
+         {hasInlineBody && (
+            <div style={{ marginLeft: ml }}>
+               <TimelineExpandedContent
+                  item={item}
+                  accentColor={accentColor}
+                  fontSize={isMobile ? 13 : 14}
+               />
+            </div>
+         )}
          {hasDetail && (
             <p
                style={{

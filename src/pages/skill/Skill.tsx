@@ -8,22 +8,15 @@ import PageSection from "@components/layout/PageSection";
 import SkillTagGroup from "./SkillTagGroup";
 import SecondarySkills from "./SecondarySkills";
 
-// Display order leads with the strongest positioning (DevOps/MLOps @ AWS),
-// mirroring the hero badge -- not alphabetical, not stack-conventional.
+// Display order highlights software development alongside IT support & infrastructure.
 const CATEGORY_CONFIG: Record<string, string> = {
-   cloud_devops: "Cloud & DevOps",
-   ai_ml: "AI / Machine Learning",
-   languages: "Languages",
-   backend: "Backend & Databases",
-   frontend: "Frontend",
-   tools_platforms: "Tools & Platforms",
+   development: "Development",
+   databases: "Databases",
+   it_support: "IT Support & Infrastructure",
+   developer_tools: "Developer Tools",
 };
 
-const SECONDARY_CATEGORIES: string[] = [
-   "cs_fundamentals",
-   "soft_skills",
-   "areas_of_interest",
-];
+const SECONDARY_CATEGORIES: string[] = ["professional_skills"];
 
 const Skill = () => {
    const skills: SkillsData = getSkills();

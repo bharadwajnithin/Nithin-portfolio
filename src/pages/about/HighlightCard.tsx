@@ -1,14 +1,23 @@
 import { motion } from "motion/react";
-import { Briefcase, GraduationCap, Rocket, Trophy } from "lucide-react";
+import {
+   Code2,
+   GraduationCap,
+   MonitorCheck,
+   Rocket,
+   ShieldCheck,
+   Wrench,
+} from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { staggerItem } from "@utils/animations";
 import { CYAN, PURPLE, GREEN, AMBER, TEXT_SECONDARY } from "@/constants/theme";
 
 const HIGHLIGHT_ICONS: { Icon: LucideIcon; color: string }[] = [
-   { Icon: Briefcase, color: CYAN },
-   { Icon: GraduationCap, color: PURPLE },
-   { Icon: Rocket, color: GREEN },
-   { Icon: Trophy, color: AMBER },
+   { Icon: GraduationCap, color: CYAN },
+   { Icon: Wrench, color: PURPLE },
+   { Icon: Code2, color: GREEN },
+   { Icon: MonitorCheck, color: CYAN },
+   { Icon: Rocket, color: PURPLE },
+   { Icon: ShieldCheck, color: AMBER },
 ];
 
 interface HighlightCardProps {
@@ -18,7 +27,7 @@ interface HighlightCardProps {
 }
 
 const HighlightCard = ({ text, index, isMobile }: HighlightCardProps) => {
-   const { Icon, color } = HIGHLIGHT_ICONS[index];
+   const { Icon, color } = HIGHLIGHT_ICONS[index % HIGHLIGHT_ICONS.length];
    return (
       <motion.div
          variants={staggerItem}

@@ -23,9 +23,29 @@ const Services = () => {
             }}
             variants={staggerContainer}
          >
-            {services.map((service, i) => (
-               <ServiceCard key={service.id} service={service} index={i} />
-            ))}
+            {services.map((service, i) => {
+               const isCenteredLast =
+                  !isMobile &&
+                  services.length % 2 === 1 &&
+                  i === services.length - 1;
+               return (
+                  <ServiceCard
+                     key={service.id}
+                     service={service}
+                     index={i}
+                     style={
+                        isCenteredLast
+                           ? {
+                                gridColumn: "1 / -1",
+                                maxWidth: 566,
+                                width: "100%",
+                                justifySelf: "center",
+                             }
+                           : undefined
+                     }
+                  />
+               );
+            })}
          </motion.div>
       </PageSection>
    );

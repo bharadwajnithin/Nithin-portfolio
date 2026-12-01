@@ -11,6 +11,7 @@ import ServiceAnimation from "./ServiceAnimation";
 interface ServiceCardProps {
    service: Service;
    index: number;
+   style?: React.CSSProperties;
 }
 
 const bentoEntry: Variants = {
@@ -23,7 +24,7 @@ const bentoEntry: Variants = {
    },
 };
 
-const ServiceCard = ({ service, index }: ServiceCardProps) => {
+const ServiceCard = ({ service, index, style }: ServiceCardProps) => {
    const [isHovered, setIsHovered] = useState(false);
    const { isMobile } = useBreakpoint();
    const colors = ACCENT_COLORS[index % ACCENT_COLORS.length];
@@ -31,7 +32,7 @@ const ServiceCard = ({ service, index }: ServiceCardProps) => {
 
    return (
       <GlassCard
-         style={{ padding: 0, overflow: "hidden" }}
+         style={{ padding: 0, overflow: "hidden", ...style }}
          variants={bentoEntry}
          whileHover={{
             y: -6,
@@ -101,6 +102,19 @@ const ServiceCard = ({ service, index }: ServiceCardProps) => {
                   />
                   {service.title}
                </h3>
+
+               {service.description && (
+                  <p
+                     style={{
+                        color: TEXT_SECONDARY,
+                        fontSize: 12,
+                        lineHeight: 1.6,
+                        marginBottom: service.list.length > 0 ? 10 : 0,
+                     }}
+                  >
+                     {service.description}
+                  </p>
+               )}
 
                <ul
                   style={{

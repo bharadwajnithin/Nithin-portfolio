@@ -1,4 +1,5 @@
 import StackAnim from "./animations/StackAnim";
+import SupportAnim from "./animations/SupportAnim";
 import PipelineAnim from "./animations/PipelineAnim";
 import NeuralNetAnim from "./animations/NeuralNetAnim";
 import AgentChatAnim from "./animations/AgentChatAnim";
@@ -13,6 +14,8 @@ interface ServiceAnimationProps {
 
 const ANIM_MAP: Record<string, React.FC<{ color: string }>> = {
    "Full-Stack Development": StackAnim,
+   "IT Support & Troubleshooting": SupportAnim,
+   "Backend Development": PipelineAnim,
    "Cloud & DevOps": PipelineAnim,
    "AI/ML & MLOps": NeuralNetAnim,
    "AI Agents & Tooling": AgentChatAnim,

@@ -80,6 +80,12 @@ import {
    Cloud,
    GitFork,
    Gamepad2,
+   Clock,
+   FileText,
+   Monitor,
+   Search,
+   ShieldCheck,
+   Wifi,
 } from "lucide-react";
 
 interface IconProps {
@@ -139,6 +145,7 @@ const SKILL_ICONS: Record<string, SkillIcon> = {
    "Express.js": { Icon: SiExpress, color: "#FFFFFF" },
    FastAPI: { Icon: SiFastapi, color: "#009688" },
    "REST API": { Icon: TbApi, color: BLUE },
+   "REST APIs": { Icon: TbApi, color: BLUE },
    GraphQL: { Icon: SiGraphql, color: "#E10098" },
    MongoDB: { Icon: SiMongodb, color: "#47A248" },
    PostgreSQL: { Icon: SiPostgresql, color: "#699ECA" },
@@ -170,6 +177,7 @@ const SKILL_ICONS: Record<string, SkillIcon> = {
    "Pandas / NumPy": { Icon: SiPandas, color: "#9A8FDB" },
    "LSTM / Neural Networks": { Icon: Brain, color: BLUE },
    "OpenCV / Image Processing": { Icon: SiOpencv, color: "#5C3EE8" },
+   OpenCV: { Icon: SiOpencv, color: "#5C3EE8" },
    "Image Processing": { Icon: SiOpencv, color: "#5C3EE8" },
    "Deep Learning": { Icon: Network, color: BLUE },
    MLOps: { Icon: Workflow, color: BLUE },
@@ -185,6 +193,7 @@ const SKILL_ICONS: Record<string, SkillIcon> = {
    "GitHub Copilot": { Icon: SiGithubcopilot, color: "#FFFFFF" },
    Git: { Icon: SiGit, color: "#F05032" },
    GitHub: { Icon: SiGithub, color: "#F4F6F7" },
+   "Git & GitHub": { Icon: SiGithub, color: "#F4F6F7" },
    "VS Code": { Icon: VscVscode, color: "#3EA8E5" },
    "IntelliJ IDEA": { Icon: SiIntellijidea, color: "#FE2857" },
    "Jupyter Notebook": { Icon: SiJupyter, color: "#F37626" },
@@ -205,13 +214,23 @@ const SKILL_ICONS: Record<string, SkillIcon> = {
    "Software Engineering": { Icon: Wrench, color: BLUE },
    "Database Management Systems": { Icon: Database, color: BLUE },
 
+   // IT Support & Infrastructure
+   "Hardware & Software Troubleshooting": { Icon: Wrench, color: BLUE },
+   "Windows & Linux": { Icon: Monitor, color: "#FCC624" },
+   Networking: { Icon: Network, color: BLUE },
+   "LAN, Wi-Fi & VPN": { Icon: Wifi, color: BLUE },
+   "Active Directory": { Icon: ShieldCheck, color: BLUE },
+   "Root Cause Analysis": { Icon: Search, color: BLUE },
+
    // Soft skills
    Leadership: { Icon: Crown, color: BLUE },
    "Problem Solving": { Icon: Puzzle, color: BLUE },
    Communication: { Icon: MessageCircle, color: BLUE },
+   "Time Management": { Icon: Clock, color: BLUE },
    Teamwork: { Icon: Users, color: BLUE },
    "Critical Thinking": { Icon: Lightbulb, color: BLUE },
    Adaptability: { Icon: Shuffle, color: BLUE },
+   "Technical Documentation": { Icon: FileText, color: BLUE },
 
    // Areas of interest
    "Full-Stack Development": { Icon: Layers, color: BLUE },
