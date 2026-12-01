@@ -1,4 +1,30 @@
 {
-  "professional_experience": [],
-  "positions_of_responsibility": []
+   "professional_experience": [
+      {
+         "id": 1,
+         "date": "[MONTH YEAR] - Present",
+         "title": "",
+         "position": "Desktop Support Engineer",
+         "company": "Wipro",
+         "location": "Mysore ,Karnataka, India",
+         "summary": "I help users resolve everyday technical issues, including laptop startup problems, application crashes, VPN connectivity, network issues, and operating system errors.",
+         "description": {
+            "1": "Troubleshooting hardware and software issues.",
+            "2": "Supporting Windows and Linux operating systems.",
+            "3": "Diagnosing LAN, Wi-Fi, VPN, and connectivity problems.",
+            "4": "Providing remote and on-site technical assistance.",
+            "5": "Handling user requests and documenting resolutions.",
+            "6": "Identifying root causes and following support procedures.",
+            "7": "Managing support priorities and meeting SLA requirements."
+         },
+         "skills": [
+            "[Ticketing Tool]",
+            "[Remote Support Tool]",
+            "Active Directory",
+            "Windows",
+            "Linux"
+         ]
+      }
+   ],
+   "positions_of_responsibility": []
 }

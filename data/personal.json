@@ -1,21 +1,58 @@
 {
   "name": "Nithin K S",
-  "title": "Software Developer",
+  "title": "Software Developer & Desktop Support Engineer",
   "location": "Mysore, Karnataka, India",
-  "contact": { "email": "bharadwajnithin666@gmail.com", "phone": "+91 7975048013", "linkedin": "nithin-ks2005", "github": "bharadwajnithin" },
-  "roles": ["Software Developer", "Java Developer", "Full-Stack Developer", "Problem Solver"],
-  "about": {
-    "greeting": "Hi, my name is Nithin K S.",
-    "current_role": "Computer Science Engineering student and software developer focused on building practical, user-friendly applications.",
-    "specialization": "Experienced with Java, Spring Boot, React, MongoDB, and REST API integration for full-stack web applications.",
-    "education": "Completed  a B.E. in Computer Science & Engineering at ATME College of Engineering, Mysore (2023-2026).",
-    "competitive_programming": "Hands-on with Git, GitHub, Linux, data structures, OOP, operating systems, and DBMS."
+  "contact": {
+    "email": "bharadwajnithin666@gmail.com",
+    "phone": "+91 7975048013",
+    "linkedin": "nithin-ks2005",
+    "github": "bharadwajnithin"
   },
-  "statistics": { "projects": "3", "languages": "5", "frameworks": "2", "databases": "2" },
-  "languages": [{ "name": "English", "level": "Professional Working" }, { "name": "Kannada", "level": "Native" }, { "name": "Hindi", "level": "Professional Working" }],
-  "social_profiles": [
-    { "id": 1, "name": "LinkedIn", "link": "https://www.linkedin.com/in/nithin-ks2005/", "icon": "BsLinkedin" },
-    { "id": 2, "name": "GitHub", "link": "https://github.com/bharadwajnithin/", "icon": "FaGithub" }
+  "roles": [
+    "Software Developer & Desktop Support Engineer",
+    "Java & Spring Boot Developer",
+    "Full-Stack Web Developer",
+    "IT Support & Troubleshooting Specialist"
   ],
-  "site": { "counter_namespace": "nithin-ks-portfolio", "tech_stack": ["React", "Vite", "TypeScript", "Tailwind CSS"] }
+  "about": {
+    "greeting": "Hi, I'm Nithin K S.",
+    "description": "I build full-stack applications with Java, Spring Boot, and React. I also work in IT support, helping users solve technical problems and keeping systems running smoothly.",
+    "intro": "I'm a Computer Science Engineering graduate from Mysore who enjoys two things: building software and fixing what's broken.",
+    "support_role": "As a Desktop Support Engineer, I help users resolve hardware, software, operating system, and network-related problems. This experience has taught me to stay calm under pressure, identify root causes, and communicate technical solutions clearly.",
+    "development_focus": "Outside my support responsibilities, I build full-stack applications using Java, Spring Boot, React, MongoDB, Python, and Django. I enjoy turning real-world problems into practical and easy-to-use applications.",
+    "mindset_title": "How IT Support Makes Me a Better Developer",
+    "mindset_practical": "Supporting real users helps me understand how software behaves in practical situations.",
+    "mindset_workflow": "I apply the same troubleshooting mindset to development: reproduce the issue, isolate the root cause, implement a solution, test it, and document the result.",
+    "mindset_quality": "This experience also helps me focus on error handling, logging, usability, and building reliable applications."
+  },
+  "statistics": {
+    "projects": "3+",
+    "languages": "5+",
+    "frameworks": "2+",
+    "databases": "2",
+    "professional_roles": "1"
+  },
+  "languages": [
+    { "name": "English", "level": "Professional Working" },
+    { "name": "Kannada", "level": "Native" },
+    { "name": "Hindi", "level": "Professional Working" }
+  ],
+  "social_profiles": [
+    {
+      "id": 1,
+      "name": "LinkedIn",
+      "link": "https://www.linkedin.com/in/nithin-ks2005/",
+      "icon": "BsLinkedin"
+    },
+    {
+      "id": 2,
+      "name": "GitHub",
+      "link": "https://github.com/bharadwajnithin/",
+      "icon": "FaGithub"
+    }
+  ],
+  "site": {
+    "counter_namespace": "nithin-ks-portfolio",
+    "tech_stack": ["React", "Vite", "TypeScript", "Tailwind CSS"]
+  }
 }

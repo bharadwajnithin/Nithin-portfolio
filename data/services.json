@@ -1,6 +1,32 @@
 [
-  { "id": 1, "title": "Full-Stack Development", "list": ["React interfaces", "Spring Boot REST APIs", "MongoDB integration", "Responsive web applications"] },
-  { "id": 2, "title": "Backend Development", "list": ["Java applications", "Spring Boot", "REST API development", "MySQL and MongoDB"] },
-  { "id": 3, "title": "Python & Django", "list": ["Django web applications", "OpenCV integration", "Image processing", "Role-based modules"] },
-  { "id": 4, "title": "Development Tools", "list": ["Git and GitHub", "Linux", "Postman", "VS Code and IntelliJ IDEA"] }
+  {
+    "id": 1,
+    "title": "Full-Stack Development",
+    "description": "Building practical web applications using Java, Spring Boot, React, and databases.",
+    "list": [
+      "Java & Spring Boot backends",
+      "Interactive React interfaces",
+      "MySQL & MongoDB integration"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "IT Support & Troubleshooting",
+    "description": "Diagnosing and resolving hardware, software, operating system, and connectivity issues.",
+    "list": [
+      "Windows & Linux OS support",
+      "LAN, Wi-Fi & VPN diagnostics",
+      "Root cause analysis & SLA tracking"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Backend Development",
+    "description": "Creating REST APIs, implementing authentication, and integrating databases.",
+    "list": [
+      "RESTful API architecture",
+      "JWT & OAuth authentication",
+      "Reliable data persistence & logging"
+    ]
+  }
 ]

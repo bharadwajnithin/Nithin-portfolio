@@ -62,7 +62,7 @@
       "node": ">=24.11.0",
       "pnpm": ">=10.0.0"
    },
-   "description": "Nithin K S - Software Developer portfolio featuring Java, Spring Boot, React, Django, MongoDB, and MySQL projects.",
+   "description": "Nithin K S - Software Developer & Desktop Support Engineer portfolio featuring Java, Spring Boot, React, Django, MongoDB, MySQL, and IT support.",
    "repository": {
       "type": "git",
       "url": "git+https://github.com/bharadwajnithin/"
