@@ -7,4 +7,12 @@
 pnpm install
 pnpm dev
 pnpm build
+
+
+ or 
+ npm install 
+ npm run dev
+npm build 
 ```
+
+
